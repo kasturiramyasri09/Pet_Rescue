@@ -1,0 +1,16 @@
+{
+  "name": "pet-rescue-portal",
+  "version": "1.0.0",
+  "description": "Pet Adoption and Rescue Management Portal",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "client": "cd frontend && npm start",
+    "server": "cd backend && node server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "author": "",
+  "license": "ISC"
+}
